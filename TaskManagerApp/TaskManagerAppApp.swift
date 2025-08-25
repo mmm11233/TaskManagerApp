@@ -1,17 +1,13 @@
-//
-//  TaskManagerAppApp.swift
-//  TaskManagerApp
-//
-//  Created by Mariam Joglidze on 26.08.25.
-//
-
 import SwiftUI
 
 @main
-struct TaskManagerAppApp: App {
+struct TaskManagerApp: App {
+    @StateObject private var taskManager = TaskManager()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(taskManager)
         }
     }
 }

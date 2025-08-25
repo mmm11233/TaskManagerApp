@@ -1,23 +1,17 @@
-//
-//  ContentView.swift
-//  TaskManagerApp
-//
-//  Created by Mariam Joglidze on 26.08.25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack(spacing: 20) {
+            Text("Task Manager").font(.largeTitle).bold()
+            TaskListView()
+            AddTaskView()
+            RemoveTaskView()
         }
         .padding()
     }
 }
+
 
 #Preview {
     ContentView()
